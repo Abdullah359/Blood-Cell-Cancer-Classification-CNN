@@ -1,0 +1,19 @@
+{
+    "class_indices": {
+        "Benign": 0,
+        "[Malignant] Pre-B": 1,
+        "[Malignant] Pro-B": 2,
+        "[Malignant] early Pre-B": 3
+    },
+    "index_to_class": {
+        "0": "Benign",
+        "1": "[Malignant] Pre-B",
+        "2": "[Malignant] Pro-B",
+        "3": "[Malignant] early Pre-B"
+    },
+    "img_size": [
+        128,
+        128
+    ],
+    "rescale_factor": 0.00392156862745098
+}

@@ -1,0 +1,11 @@
+Record Number,Image Filename,Actual Class,Predicted Class,Prediction Confidence (%),Prediction Result
+1,Snap_227 - Copy.jpg,[Malignant] early Pre-B,[Malignant] early Pre-B,100.00%,Correct
+2,Snap_390.jpg,[Malignant] Pre-B,[Malignant] Pre-B,100.00%,Correct
+3,Snap_126 - Copy.jpg,[Malignant] early Pre-B,[Malignant] early Pre-B,99.99%,Correct
+4,Snap_334.jpg,[Malignant] Pro-B,[Malignant] Pro-B,95.58%,Correct
+5,Sap_148 (59).jpg,[Malignant] early Pre-B,[Malignant] early Pre-B,99.72%,Correct
+6,Snap_054.jpg,Benign,Benign,99.97%,Correct
+7,Snap_001 - Copy.jpg,[Malignant] early Pre-B,[Malignant] early Pre-B,100.00%,Correct
+8,Snap_504.jpg,[Malignant] Pre-B,[Malignant] Pre-B,100.00%,Correct
+9,Snap_297.jpg,[Malignant] early Pre-B,[Malignant] early Pre-B,99.98%,Correct
+10,Snap_534.jpg,[Malignant] Pre-B,[Malignant] Pre-B,100.00%,Correct
